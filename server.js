@@ -23,3 +23,13 @@ function outer() {
 }
 
 outer();  // This will call the inner function and print "hello from outer"
+
+
+SDFSADF
+SF
+ASFS
+F
+ASFSF
+ASF
+ASDF
+S
